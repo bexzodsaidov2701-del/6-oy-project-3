@@ -1,0 +1,408 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 1414px;
+  margin: 0 auto;
+  padding: 0px 20px;
+}
+
+.ota-sn {
+  background-image: url(./suitcase-travel-summer-holidays-vacation-travelers-luggage\ 1\ \(2\).png);
+  background-repeat: no-repeat;
+  background-color: transparent;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  z-index: 2;
+}
+
+.sos {
+  background: rgba(18, 11, 11, 0.5098039216);
+  padding: 29px 0px;
+}
+
+.off {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar {
+  z-index: 1;
+  transform: translateY(-300px);
+  padding: 30px 0;
+  width: 100%;
+  position: absolute;
+  background: rgb(46, 230, 247);
+  top: 65px;
+  left: 0;
+  transition: transform 1s linear;
+}
+
+.open {
+  transform: translateY(27px);
+}
+
+.hoh {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+ul {
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+  list-style-type: none;
+  text-decoration: none;
+}
+
+a {
+  list-style-type: none;
+  text-decoration: none;
+  color: white;
+}
+
+.btn1 {
+  border: none;
+  width: 21px;
+  height: 21px;
+  background: none;
+  background-repeat: no-repeat;
+}
+
+.img1 {
+  width: 150px;
+}
+
+.close-btn {
+  background-image: url("./closebtn.svg");
+}
+
+.solin {
+  color: white;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.xcx {
+  color: white;
+  text-align: center;
+  font-size: 20px;
+}
+
+.qas {
+  padding-top: 80px;
+}
+
+.hero {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+/* SLIDER */
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+  max-width: 1100px;
+}
+
+.card {
+  position: relative;
+  width: 320px;
+  height: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.card.active {
+  transform: scale(1.05);
+}
+
+.card-info {
+  position: absolute;
+  bottom: 0;
+  background: white;
+  width: 100%;
+  padding: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  text-align: left;
+}
+
+.card-info h3 {
+  margin-bottom: 10px;
+}
+
+.card-info p {
+  font-size: 14px;
+  color: #666;
+}
+
+.nav {
+  position: absolute;
+  background: white;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.why {
+  position: relative;
+  min-height: 100vh;
+  background: url("./SJJSJSSJSJ.png");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.why-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  padding: 40px 20px;
+}
+
+h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  opacity: 0.9;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+}
+
+.card {
+  background: #f3f3f3;
+  color: #333;
+  width: 280px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.card a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.negar {
+  width: 350px;
+}
+
+.zasa {
+  margin-left: 50px;
+}
+
+.rors1 {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.acas {
+  margin-top: 30px;
+  background-image: url(./unsplash_TejFa7VW5e4\ \(1\).png);
+  background-repeat: no-repeat;
+  background-color: transparent;
+  background-size: cover;
+  border-radius: 15px;
+  background-position: center;
+  padding: 50px;
+  position: relative;
+}
+
+.oppo {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.olop {
+  width: 350px;
+  height: 350px;
+  border-radius: 20px;
+}
+
+.dof {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  padding: 10px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+  border: none;
+}
+
+.oppo1 {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+}
+
+.img10 {
+  width: 200px;
+}
+
+.toreto {
+  margin-top: 30px;
+}
+
+.Temu {
+  width: 350px;
+  background-color: aquamarine;
+  border-radius: 15px;
+}
+
+.asalm {
+  text-align: center;
+}
+
+.qasola {
+  margin-left: 100px;
+}
+
+@media only screen and (min-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .solasow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .dodsa {
+    margin-left: 100px;
+    text-align: center;
+  }
+}
+@media only screen and (min-width: 1414px) {
+  .cards1 {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  .solasow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+  }
+  .dodsa {
+    margin-left: 100px;
+    text-align: center;
+  }
+  .medis {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    justify-content: center;
+  }
+  .navbar {
+    position: static;
+    transform: translate(0px);
+    background: none;
+  }
+  .popls {
+    display: flex;
+    gap: 100px;
+  }
+}/*# sourceMappingURL=styles.css.map */
